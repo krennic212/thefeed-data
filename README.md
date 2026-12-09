@@ -23,13 +23,15 @@ Base URL: `https://raw.githubusercontent.com/krennic212/thefeed-data/main`
 | `data/incidents.csv` | The same rows |
 | `docs/methodology.md` | Keywords, inclusion rules, caveats |
 | `scrapers/x-keywords.md` | How X posts are searched and reviewed |
+| `scripts/build_csv.py` | Rebuilds the CSV from the JSON |
 
 ## How a row is added
 
 1. Search X for the keyword list in `scrapers/x-keywords.md`.
 2. Keep posts from a news outlet that link to an article.
 3. A person checks the post text against the article before the row is written.
-4. Commit the JSON and CSV together.
+4. Add the row to `data/incidents.json` (newest first), then run `python3 scripts/build_csv.py` to regenerate `data/incidents.csv`.
+5. Commit the JSON and CSV together.
 
 There is no unattended scraper writing to this repo. Outlet pages block a lot of automated fetches, and unsourced pages get the motive wrong.
 
