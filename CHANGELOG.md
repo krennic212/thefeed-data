@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (sweep 4)
+
+- Three-item cap applied to the most radicalizing lines. Kingsbury is now BBC (“I will die for Allah, I will kill for Allah.”), the Independent (“I’m not a kid any more, I’m a soldier.”), and the Daily Mail filming line. Dropped the GB News repeat and the Court News “didn’t mean it” item. Dropped `vehari-honor`, a second write-up of the same Vehari conviction with no quote.
+- Added rows that were not already in the index: Crocus City Hall (BBC and AP; Islamic State claim; Ukraine allegation flagged), Heaton Park third item (Guardian, 999 pledge to Islamic State; one death attributed to police gunfire), Vienna Taylor Swift plot (AP), Mannheim indictment (German Federal Public Prosecutor), Oslo Pride trial opening (BBC, oath to Islamic State), and the Greater Manchester Jewish-community plot (Reuters, Counter Terrorism Policing, Manchester Evening News).
+- Discovery lists named in the methodology: Europol TE-SAT, CST, Fondapol/GTD/ACLED, TheReligionofPeace. They are indexes only. `plot` is documented as its own category.
+
 ## 2026-12-09 (sweep 3)
 
 - Scope widened: `islamist` rows no longer need a shouted phrase, and a new category `antisemitic` covers attacks on Jews or Jewish- and Israel-linked targets with no Islamist motive reported. `scripts/build_csv.py` now accepts `antisemitic`; README and `docs/methodology.md` document both.
