@@ -10,8 +10,10 @@ A row is included only when a credible source links the act to one of these:
 
 - A shouted or stated phrase such as “Allahu Akbar,” “Free Palestine,” “kill for Allah,” or a named Islamist claim.
 - An honor killing, or a court sentence the outlet itself describes as an honor killing.
+- A jihadist or Islamist terror attack (category `islamist`), where authorities or a reputable outlet report the motive, for example Islamic State-inspired or charged as terrorism, even when no phrase was reported.
+- An antisemitic attack on Jews or on Jewish- or Israel-linked targets (category `antisemitic`), where police, prosecutors or a reputable outlet describe it that way and no Islamist motive has been found.
 
-Ordinary crime with no reported phrase or honor element is left out. A case stays in the file when officials later dispute the motive, and the row says so. Example: the Toulouse police stabbing, where the outlet reported both the shout and the prosecutors’ statement that the attack was not Islamist.
+Ordinary crime with no reported phrase, terror motive, antisemitic motive or honor element is left out. A case stays in the file when officials later dispute the motive, and the row says so. Example: the Toulouse police stabbing, where the outlet reported both the shout and the prosecutors’ statement that the attack was not Islamist.
 
 ## Feed
 

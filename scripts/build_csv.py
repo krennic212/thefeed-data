@@ -13,7 +13,7 @@ CSV_PATH = ROOT / "data" / "incidents.csv"
 COLUMNS = ["id", "date", "outlet", "handle", "category", "phrase", "location",
            "killed", "injured", "quote", "quoteBy", "url", "body"]
 REQUIRED = ["id", "outlet", "handle", "date", "category", "phrase", "url", "body"]
-CATEGORIES = {"allahu-akbar", "free-palestine", "honor", "islamist"}
+CATEGORIES = {"allahu-akbar", "free-palestine", "honor", "islamist", "antisemitic"}
 
 
 def validate(rows):
