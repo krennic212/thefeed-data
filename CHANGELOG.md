@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-10 (daily sweep)
+
+- Added 4 sourced rows covering 3 incidents, prepended newest first:
+  - Kolai-Palas, Pakistan (Dawn, Dec 9): a young man and a married woman allegedly killed for honour under the Chor custom; district police quoted.
+  - Indio, California (KESQ, Dec 9): a protester who displayed antisemitic messages and shouted anti-Jewish messages pushed an 89-year-old man at a menorah lighting; arrested on suspicion of battery. No hate-crime charge reported.
+  - Sweden synagogue plot (JNS, Dec 9; Swedish Prosecution Authority, Dec 8): a 36-year-old Iraqi citizen living in Belgium charged with preparing terrorist attacks on synagogues in Malmö and Cologne and on a Swedish person linked to the Jewish community, on behalf of HAYI. Category `plot`. Allegations only; he denies the charges. Disputed: The Guardian gave his age as 26; the prosecutor corrected it to 36.
+- Reviewed and not added: Antwerp menorah vandalism (Dec 8; police still investigating whether it was a hate crime and whether the suspect is mentally ill; the “Allahu akbar” line is a volunteer’s account of the pursuit), Marck/Calais church vandalism (property damage; suspect declared criminally irresponsible), Plateau State, Nigeria killings (BBC describes farmer-herder conflict with casualties on both sides), Gujarat ATS “Khilafat-e-Hind” arrests (recruitment/propaganda; no specific plan named), Surrey campus menorah (Dec 5) and Forest Hills rabbi guilty plea (Dec 3), both published before the newest indexed date.
+
 ## 2026-12-09 (sweep 4)
 
 - Three-item cap applied to the most radicalizing lines. Kingsbury is now BBC (“I will die for Allah, I will kill for Allah.”), the Independent (“I’m not a kid any more, I’m a soldier.”), and the Daily Mail filming line. Dropped the GB News repeat and the Court News “didn’t mean it” item. Dropped `vehari-honor`, a second write-up of the same Vehari conviction with no quote.
