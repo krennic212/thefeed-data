@@ -1,5 +1,48 @@
 [
   {
+    "id": "aya-radwan-manassa",
+    "outlet": "Al Manassa",
+    "handle": "Almanassa_news",
+    "date": "2026-12-10",
+    "category": "honor",
+    "phrase": null,
+    "quote": "In his confessions, the brother stated that he confronted his parents with the ministry’s post, discovered they had concealed the truth, and resolved to kill his sister “to avoid scandal.”",
+    "quoteBy": "Brother’s confessions to the Public Prosecution, via Al Manassa",
+    "location": "Al-Shobak Al-Sharqi, Al-Saff, Giza, Egypt",
+    "killed": 1,
+    "url": "https://manassa.news/en/news/35439",
+    "body": "Al Manassa reported that a Giza Criminal Court circuit in Al-Saff sentenced Aya Radwan’s brother, a brick factory worker, to two years in prison with hard labor on Wednesday, December 9, 2026, for killing his 16-year-old sister in September 2026, although prosecutors had referred him for premeditated murder. In his confessions he said he resolved to kill her “to avoid scandal” after learning she had travelled to Alexandria with a young man. An anonymous legal source linked to the defendant’s family attributed the reduced sentence to the parents’ reconciliation with their son and to a forensic report the court treated as showing she had “compromised her honor.” The court’s written reasoning had not been published. Egyptian Streets (Dec 11) also headlined the case a “Family Honour Killing.”"
+  },
+  {
+    "id": "rushdie-doj",
+    "outlet": "U.S. Department of Justice",
+    "handle": "TheJusticeDept",
+    "date": "2026-12-10",
+    "category": "islamist",
+    "phrase": null,
+    "quote": "“During a peaceful speaking event, Matar viciously attacked Mr. Rushdie to both impress and support Hizballah and that terrorist organization’s Iranian sponsors,” said Acting Principal Deputy Assistant Attorney General for National Security M. Scott Proctor.",
+    "quoteBy": "M. Scott Proctor, DOJ National Security Division",
+    "location": "Chautauqua Institution, Chautauqua, New York",
+    "killed": 0,
+    "url": "https://www.justice.gov/opa/pr/new-jersey-man-convicted-terrorism-offenses-related-his-attempted-murder-salman-rushdie",
+    "body": "The Justice Department said Hadi Matar, 29, of Fairview, New Jersey, was sentenced on December 10, 2026 to 30 years in federal prison for terrorism offenses, including attempting to provide material support to Hizballah, over the August 12, 2022 stabbing of author Salman Rushdie at the Chautauqua Institution. DOJ said Matar attempted to carry out the 1989 fatwa issued by Iran’s supreme leader calling for Rushdie’s execution, which Hizballah’s Hassan Nasrallah endorsed in 2006, and that he travelled to the event under a false name combining the names of Nasrallah and Imad Mughniyeh. Rushdie survived."
+  },
+  {
+    "id": "holocaust-memorial-rbb",
+    "outlet": "rbb24",
+    "handle": "rbb24",
+    "date": "2026-12-10",
+    "category": "islamist",
+    "phrase": null,
+    "quote": "Das Berliner Kammergericht hatte den Mann als Anhänger der Dschihadistenmiliz Islamischer Staat bezeichnet. Sein Ziel sei es gewesen, \"Ungläubige\" zu töten, hieß es.",
+    "quoteBy": "rbb24, describing the Kammergericht’s findings",
+    "location": "Memorial to the Murdered Jews of Europe, Berlin, Germany",
+    "killed": 0,
+    "injured": 1,
+    "url": "https://www.rbb24.de/panorama/beitrag/2026/12/urteil-rechtskraeftig-attacke-holocaust-mahnmal-berlin.html",
+    "body": "rbb24 reported on December 10, 2026 that Germany’s Federal Court of Justice (BGH) upheld the 13-year prison sentence for the Syrian defendant, then 19, who stabbed and seriously injured a Spanish tourist at Berlin’s Holocaust memorial on February 21, 2025, making the conviction final. The Kammergericht had described him as a follower of Islamic State whose goal was to kill “infidels.”"
+  },
+  {
     "id": "kolai-palas-dawn",
     "outlet": "Dawn",
     "handle": "dawn_com",

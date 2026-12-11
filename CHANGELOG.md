@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-11 (daily sweep)
+
+- Added 3 sourced rows covering 2 new incidents and 1 new development, prepended newest first:
+  - Al-Saff, Giza, Egypt (Al Manassa, Dec 10): a Giza Criminal Court sentenced Aya Radwan’s brother to two years in prison with hard labor on Dec 9 for killing his 16-year-old sister in September 2026; in his confessions he said he resolved to kill her “to avoid scandal.” Category `honor`. The court’s written reasoning had not been published.
+  - Chautauqua, New York (U.S. Department of Justice, Dec 10): Hadi Matar sentenced to 30 years in federal prison for terrorism offenses, including attempting to provide material support to Hizballah, over the August 12, 2022 stabbing of Salman Rushdie, which DOJ tied to the Iranian fatwa endorsed by Hizballah. Category `islamist`. New incident for the index.
+  - Berlin Holocaust memorial (rbb24, Dec 10): Germany’s Federal Court of Justice upheld the 13-year sentence for the February 2025 knife attack, making it final; third item for this incident (cap reached).
+- Reviewed and not added: Amsterdam Maccabi “Jew-hunt” sentencings (Amsterdam court, Dec 8 and Dec 10; community-service sentences, no new radicalizing line), Berlin Frankfurter Tor, Marlboro NJ and Brookfield MA menorah vandalism (property damage), Culver City and Bellingham antisemitic-threat charges (threats only, no attack), Baghpat, India love-marriage killing (major outlets describe a love-marriage dispute, not an honour killing), Hengaw Karaj and Bojnord femicides (not described as honour killings), Antwerp menorah (already reviewed Dec 10; no change), Kingsbury conviction coverage (already at the three-item cap).
+
 ## 2026-12-10 (daily sweep)
 
 - Added 4 sourced rows covering 3 incidents, prepended newest first:
