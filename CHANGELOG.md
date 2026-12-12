@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12 (daily sweep)
+
+- Added 2 sourced rows covering 1 new incident, prepended newest first:
+  - Mowach Goth, Karachi, Pakistan (ARY News and Daily Pakistan, Dec 12): a husband allegedly shot dead his wife and a young man in their home; police said he was arrested and confessed to an “honour killing.” Category `honor`. Allegations only.
+- Reviewed and not added: Cologne Christmas market plot tip (Dec 10; 38-year-old Iraqi held in preventive custody, police said the plan may not exist and could be a false accusation), Egyptian Streets on the Aya Radwan sentence (Dec 11; no new direct quote), Vehari sisters sentence (already indexed), Hengaw Kermanshah killing of Samira Jalkareh (not described as an honour killing), Milwaukee mosque shooting (out of scope), menorah vandalism in NJ, Long Island, Bronx and Berlin (property damage), Kingsbury conviction coverage (cap reached).
+
 ## 2026-12-11 (daily sweep)
 
 - Added 3 sourced rows covering 2 new incidents and 1 new development, prepended newest first:

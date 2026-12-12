@@ -1,5 +1,33 @@
 [
   {
+    "id": "karachi-mochko-ary",
+    "outlet": "ARY News",
+    "handle": "ARYNEWSOFFICIAL",
+    "date": "2026-12-12",
+    "category": "honor",
+    "phrase": null,
+    "quote": "Police stated that the suspect confessed to killing his wife and the young man in an act of “honour killing.”",
+    "quoteBy": "Karachi police, as reported by ARY News",
+    "location": "Mowach Goth, Karachi, Pakistan",
+    "killed": 2,
+    "url": "https://arynews.tv/cop-shot-in-head-during-dumper-chase-on-superhighway-man-kills-wife-youth-over-honour",
+    "body": "ARY News reported that a husband shot dead his wife and a young man in the Mowach Goth area of Karachi. The accused, identified as Hyder, was arrested and the bodies were shifted to Civil Hospital Karachi. Police said he confessed to the killings as an act of “honour killing.” Allegations only; no charge or court outcome reported yet."
+  },
+  {
+    "id": "karachi-mochko-dailypakistan",
+    "outlet": "Daily Pakistan",
+    "handle": "DailyPakistan",
+    "date": "2026-12-12",
+    "category": "honor",
+    "phrase": null,
+    "quote": "According to police, the suspect, identified as Haider, allegedly opened fire on his wife and a young man in the name of honour, killing both at the scene.",
+    "quoteBy": "Karachi police, as reported by Daily Pakistan",
+    "location": "Mowach Goth, Karachi, Pakistan",
+    "killed": 2,
+    "url": "https://en.dailypakistan.com.pk/12-Dec-2026/man-kills-wife-young-man-for-honour-in-karachi",
+    "body": "Daily Pakistan reported that a man shot dead his wife, Zarina, and an unidentified young man inside their house near a TCF school in Noor Shah Mohalla, Mawach Goth, in the Mochko area of Baldia Town, Karachi, over an alleged affair. Mochko police confirmed the suspect’s arrest and said they were questioning family members to establish the motive. Allegations only."
+  },
+  {
     "id": "aya-radwan-manassa",
     "outlet": "Al Manassa",
     "handle": "Almanassa_news",
