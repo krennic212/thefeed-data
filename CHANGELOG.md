@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-16 (weekly sweep)
+
+- Added 6 sourced rows covering 4 new incidents, prepended newest first:
+  - Ansbach, Germany (Nürnberger Nachrichten/dpa, Dec 15): Landgericht Ansbach sentenced a German-Iraqi man to life for murdering his sister and father in Mahad, Iraq, in summer 2025; the court found he killed his sister because he felt his honour violated. Category `honor`.
+  - Solingen, Germany (Israel National News, Ynetnews, DerWesten, Dec 14): a 41-year-old kippah-wearing man was assaulted at Solingen Hauptbahnhof by a man in a Palestinian keffiyeh who, per WDR, shouted “Allahu Akbar” and “Free Palestine”; Wuppertal prosecutors treat it as antisemitically motivated aggravated assault. Suspect not yet identified.
+  - Taunsa Sharif, Pakistan (24 News HD, Dec 14): a man allegedly strangled his newlywed wife and shot dead a 25-year-old man in a suspected honour killing; suspect at large. Allegations only.
+  - Dunyapur, Lodhran, Pakistan (Daily Jang, Dec 12): a woman allegedly shot dead by her brothers-in-law over her love marriage, per her husband's complaint. Allegations only.
+- Reviewed and not added: CSPII entry for a Birmingham knife incident (Dec 14; no outlet report found), Cologne Christmas market plot follow-ups (no charge; police say tip may be false), Lebanon ISIS cell arrests (Dec 15; plot/funding, no attack), Bondi anniversary coverage (no new development), Brooklyn menorah destruction (property damage), Milwaukee mosque shooting (out of scope).
+
 ## 2026-12-12 (daily sweep)
 
 - Added 2 sourced rows covering 1 new incident, prepended newest first:
